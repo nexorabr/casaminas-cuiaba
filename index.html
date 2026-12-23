@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Casa Minas | Cafeteria em Cuiabá</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#1d1410;--mad:#a8612a;--amb:#f0a64a;--ver:#2b4427;--cre:#f7efe2;--cre2:#efe2cc;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}body{font:400 17px/1.55 Sora,sans-serif;background:var(--cre);color:var(--ink)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Rufina,serif;line-height:1.08}
+.slat{background:repeating-linear-gradient(90deg,#3a2314 0 14px,#2a180d 14px 18px)}
+section{padding:64px var(--m)}
+.w{max-width:1080px;margin:0 auto}
+.top{padding:0;background:var(--ink);color:var(--cre);display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{aspect-ratio:4/5;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 52px;background:repeating-linear-gradient(90deg,#2c1a0e 0 14px,#23150a 14px 18px)}
+.tag{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;margin-bottom:14px}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:16px}
+.top p{color:#ecdcc4;margin-bottom:26px;max-width:34em}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--amb);color:var(--ink);font-weight:700;text-decoration:none;border-radius:4px}
+.faixa{background:var(--amb);color:var(--ink);padding:26px var(--m);text-align:center;font-weight:600}
+.faixa b{font:700 44px Rufina,serif;display:block;line-height:1}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.lead{max-width:36em;margin-bottom:34px;color:#4a3a2c}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-bottom:6px solid var(--mad);min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:22px var(--m) 26px}.cb h3{font-size:28px;margin-bottom:8px}.cb p{margin-bottom:18px;color:#4a3a2c}
+.card .bt{background:var(--ver);color:var(--cre);width:100%}
+.casa{background:var(--ver);color:var(--cre)}.casa .lead{color:#d7e3cf}.casa .tag{color:var(--amb)}
+.fotos2{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.fotos2 .pic{aspect-ratio:3/4;overflow:hidden}.fotos2 .pic img{width:100%;height:100%;object-fit:cover}
+.frase{background:var(--cre2);text-align:center}.frase p{font:700 clamp(28px,7vw,50px)/1.18 Rufina,serif;max-width:20em;margin:0 auto}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:4/5;overflow:hidden}.g img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--ink);color:var(--cre)}.dep .tag{color:var(--amb)}
+.dp{border-left:4px solid var(--amb);padding:4px 0 4px 18px;margin-bottom:26px}.dp blockquote{font:400 20px/1.45 Rufina,serif;margin-bottom:10px}.dp figcaption{font-size:14px;color:#d9c8ad}
+form fieldset{border:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:18px}
+legend{font:700 24px Rufina,serif;margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 14px;border:2px solid var(--mad);background:#fff;font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--ver);border-color:var(--ver);color:var(--cre)}
+form label:has(:focus-visible){outline:3px solid var(--amb);outline-offset:2px}
+form input[type=text]{padding:12px;border:2px solid var(--mad);background:#fff;margin:8px 0 16px;font-family:inherit}
+[data-msg]{background:#fff;border-left:4px solid var(--amb);padding:14px;margin-bottom:18px;font-size:15px}
+form .bt{background:var(--ver);color:var(--cre);width:100%}
+.pedido{background:var(--cre2)}
+details{border-bottom:2px solid var(--cre2);padding:4px 0}summary{font:700 20px Rufina,serif}details p{padding:4px 0 18px;color:#4a3a2c}
+.hor{background:var(--mad);color:var(--cre)}.hor .tag{color:#ffe0b8}
+ul.h{list-style:none;padding:0;margin:20px 0 28px}ul.h li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.3)}
+.hor .bt{background:var(--cre);color:var(--ink)}
+footer{background:var(--ink);color:#cdbba0;padding:34px var(--m) 110px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;box-shadow:0 6px 20px #0005}.fixo.on{transform:none}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(900px,100vh)}.top .pic{aspect-ratio:auto;order:2}.top .tx{display:flex;flex-direction:column;justify-content:center;padding:60px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.fotos2{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<header class="top"><div class="pic"><img src="img/topo.jpg" alt="Café na xícara Casa Minas com pão de queijo" width="1200" height="1300"></div>
+<div class="tx"><p class="tag" data-abre="0">Cafeteria · Quilombo, Cuiabá</p><h1 data-abre="1">Casa Minas</h1><p data-abre="2">Café, chocolate quente, pão de queijo e milkshake num salão de madeira ripada. Escolha o que quer e peça pelo WhatsApp.</p><div data-abre="3"><a data-btn class="bt" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,9</b>nota no Google · 386 avaliações</div>
+<section id="v"><div class="w"><p class="tag" style="color:var(--mad)">Do cardápio</p><h2>O que sai da cozinha</h2><p class="lead">Toque em pedir e a mensagem já vai pronta para o WhatsApp da Casa Minas. Valores, a casa passa na conversa.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/choc.jpg" alt="Chocolate quente" width="1000" height="1000" loading="lazy"></div><div class="cb"><h3>Chocolate quente</h3><p>Chocolate quente com chantilly e calda por cima, servido em copo de vidro.</p><a data-btn class="bt" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20um%20chocolate%20quente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café" width="1000" height="1000" loading="lazy"></div><div class="cb"><h3>Café</h3><p>Café na xícara da casa, com o nome Casa Minas na louça.</p><a data-btn class="bt" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão de queijo" width="1000" height="1000" loading="lazy"></div><div class="cb"><h3>Pão de queijo</h3><p>Pão de queijo servido na cestinha com papel da marca.</p><a data-btn class="bt" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3o%20de%20queijo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milkshake" width="1000" height="1000" loading="lazy"></div><div class="cb"><h3>Milkshake</h3><p>Milkshake com chantilly e calda de chocolate na taça.</p><a data-btn class="bt" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w"><p class="tag">A casa</p><h2>Madeira ripada, folhagem e luz quente</h2><p class="lead">Mesas redondas, sofás e o letreiro Casa Minas na parede de plantas. Um lugar para sentar e ficar.</p><div class="fotos2"><div class="fp" data-entra="foto"><div class="pic"><img src="img/salao1.jpg" alt="Salão da Casa Minas com o balcão ao fundo" width="1200" height="1600" loading="lazy"></div></div><div class="fp" data-entra="foto"><div class="pic"><img src="img/salao2.jpg" alt="Sofás e parede ripada da Casa Minas" width="1200" height="1600" loading="lazy"></div></div></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Quem prova o pão de queijo da Casa Minas, volta.</p></div></section>
+<section><div class="w"><p class="tag" style="color:var(--mad)">Galeria</p><h2>Detalhes da mesa</h2><p class="lead">Louça com a marca, cestinha, parede ripada e muita luz.</p><div class="gal"><div class="g"><img src="img/g1.jpg" alt="Casa Minas, detalhe 1" loading="lazy" width="800" height="800"></div><div class="g"><img src="img/g2.jpg" alt="Casa Minas, detalhe 2" loading="lazy" width="800" height="800"></div><div class="g"><img src="img/g3.jpg" alt="Casa Minas, detalhe 3" loading="lazy" width="800" height="800"></div><div class="g"><img src="img/g4.jpg" alt="Casa Minas, detalhe 4" loading="lazy" width="800" height="800"></div><div class="g"><img src="img/g5.jpg" alt="Casa Minas, detalhe 5" loading="lazy" width="800" height="800"></div><div class="g"><img src="img/g6.jpg" alt="Casa Minas, detalhe 6" loading="lazy" width="800" height="800"></div></div></div></section>
+<section class="dep"><div class="w"><p class="tag">Clientes</p><h2>Quem deu 5 estrelas</h2><p class="lead" style="color:#d9c8ad">Avaliações reais, direto do Google.</p><figure class="dp" data-entra="sobe"><blockquote>Experiência maravilhosa! Pão de queijo delicioso. Lugar muito aconchegante e ótimo atendimento. Certamente voltaremos mais vezes.</blockquote><figcaption>Alexandre J. · 5 estrelas, no Google</figcaption></figure><figure class="dp" data-entra="sobe"><blockquote>Experiência excelente! Os  pães de queijo são maravilhosos, ambiente muito agradável e atendimento impecável. Tudo muito bem feito e acolhedor. Com certeza recomendo e voltarei mais vezes! ⭐⭐⭐⭐⭐</blockquote><figcaption>Kelly C. · 5 estrelas, no Google</figcaption></figure><figure class="dp" data-entra="sobe"><blockquote>Um lugar sensacional e aconchegante, nunca comi um pão de queijo tão bom em Cuiabá, recomendo o com carne seca com banana.</blockquote><figcaption>lukas M. · 5 estrelas, no Google</figcaption></figure><figure class="dp" data-entra="sobe"><blockquote>Al de tudo muito gostoso o atendimento é excelente.</blockquote><figcaption>Rogerio B. · 5 estrelas, no Google</figcaption></figure><figure class="dp" data-entra="sobe"><blockquote>Espaço muito agradável, atendente simpática, paes de queijos deliciosos. Vale muito a pena!</blockquote><figcaption>Isadora C. · 5 estrelas, no Google</figcaption></figure></div></section>
+<section class="pedido" id="p"><div class="w"><p class="tag" style="color:var(--mad)">Monte o pedido</p><h2>O que vai hoje?</h2><p class="lead">Marque o que quer e envie. A mensagem sai pronta.</p>
+<form data-pedido="5565993098888" data-oi="Oi, Casa Minas! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?"><fieldset><legend>Escolha</legend><label><input type="checkbox" value="chocolate quente" checked>Chocolate quente</label><label><input type="checkbox" value="café">Café</label><label><input type="checkbox" value="pão de queijo">Pão de queijo</label><label><input type="checkbox" value="milkshake">Milkshake</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Quantas pessoas, para quando"><p data-msg aria-live="polite">Oi, Casa Minas! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5565993098888" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><p class="tag" style="color:var(--mad)">Dúvidas</p><h2>Perguntas rápidas</h2><div style="margin-top:20px">
+<details><summary>Como faço o pedido?</summary><p>Escolha acima e envie. A conversa abre no WhatsApp da Casa Minas com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a Casa Minas passa pelo WhatsApp.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: R. Estevão de Mendonça, 879, Quilombo, Cuiabá. De segunda a sexta das 7h às 18h; sábado e domingo das 8h às 12h.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o telefone?</summary><p>(65) 99309-8888, no WhatsApp.</p></details></div></div></section>
+<section class="hor"><div class="w"><p class="tag">Venha</p><h2>Horário e endereço</h2><ul class="h"><li><span>Segunda-feira</span><b>07h – 18h</b></li><li><span>Terça-feira</span><b>07h – 18h</b></li><li><span>Quarta-feira</span><b>07h – 18h</b></li><li><span>Quinta-feira</span><b>07h – 18h</b></li><li><span>Sexta-feira</span><b>07h – 18h</b></li><li><span>Sábado</span><b>08h – 12h</b></li><li><span>Domingo</span><b>08h – 12h</b></li></ul><p>R. Estevão de Mendonça, 879<br>Quilombo, Cuiabá - MT, 78040-440</p><p style="margin:24px 0 8px"><a data-btn class="bt" href="https://maps.google.com/?cid=1722113359452479536" target="_blank" rel="noopener">Ver no mapa</a></p><p><a data-btn class="bt" href="https://www.instagram.com/casaminascba/" target="_blank" rel="noopener" style="margin-top:12px">@casaminascba</a></p></div></section>
+<footer>Casa Minas · Cafeteria · Cuiabá, MT</footer>
+<a data-btn class="bt fixo" href="https://wa.me/5565993098888?text=Oi%2C%20Casa%20Minas%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
